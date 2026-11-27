@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Comercial IA</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px system-ui;background:#f4f8f7;color:#142b34}
+main,header,footer{max-width:960px;margin:auto;padding:24px}
+.hero{background:#103d3c;color:white;padding:30px;border-radius:22px}
+h1{font-size:38px;line-height:1.1}
+p{line-height:1.6}
+.card{background:white;padding:22px;border-radius:16px;margin:18px 0;border:1px solid #d5e4df}
+button,.btn{display:inline-block;background:#b8ef79;color:#163629;padding:15px;border:0;border-radius:10px;font:inherit;font-weight:bold;text-decoration:none;cursor:pointer}
+input,select,textarea{width:100%;padding:12px;margin:8px 0 18px;border:1px solid #a6b9b5;border-radius:8px;font:inherit}
+small{color:#526962}
+</style>
+</head>
+<body>
+<header><strong>RADAR COMERCIAL IA | Uruguay</strong></header>
+<main>
+<section class="hero">
+<h1>Detectá oportunidades. Atraé clientes.</h1>
+<p>Estrategias comerciales personalizadas para pequeños negocios.</p>
+<a class="btn" href="#pedido">Solicitar mi plan</a>
+</section>
+<section class="card">
+<h2>Paquete comercial inicial</h2>
+<ul>
+<li>Análisis de competidores.</li>
+<li>Detección de oportunidades.</li>
+<li>5 publicaciones publicitarias.</li>
+<li>3 promociones personalizadas.</li>
+<li>Estrategia comercial para WhatsApp.</li>
+</ul>
+<h1>$990 UYU</h1>
+<p>Pago único. Sin mensualidades.</p>
+<small>Alcance y plazo a confirmar antes de contratar.</small>
+</section>
+<section class="card" id="pedido">
+<h2>Solicitá tu plan comercial</h2>
+<form id="formulario">
+<label>Nombre del negocio</label>
+<input id="negocio" required>
+<label>Rubro</label>
+<select id="rubro">
+<option>Gastronomía</option>
+<option>Comercio</option>
+<option>Servicios</option>
+<option>Otro</option>
+</select>
+<label>Redes sociales (opcional)</label>
+<input id="redes">
+<label>¿Qué necesitás mejorar?</label>
+<textarea id="objetivo" required></textarea>
+<button type="submit">Enviar por WhatsApp</button>
+</form>
+<small>Los datos no se almacenan en esta página.</small>
+</section>
+</main>
+<footer>
+Radar Comercial IA — Uruguay.
+Servicio piloto de asesoramiento comercial.
+No se garantizan resultados de ventas.
+</footer>
+<script>
+document.getElementById('formulario').addEventListener('submit',function(e){
+e.preventDefault();
+const v=id=>document.getElementById(id).value;
+const mensaje=[
+'Hola, quiero consultar por Radar Comercial IA ($990 UYU).',
+'Negocio: '+v('negocio'),
+'Rubro: '+v('rubro'),
+'Redes: '+v('redes'),
+'Objetivo: '+v('objetivo')
+].join('\n');
+window.location.href='https://wa.me/59893586284?text='+encodeURIComponent(mensaje);
+});
+</script>
+</body>
+</html>
